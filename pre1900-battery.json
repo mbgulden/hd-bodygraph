@@ -1,0 +1,430 @@
+[
+  {
+    "name": "Albert Einstein",
+    "birth_local": "1879-03-14T11:30",
+    "place": "Ulm, Germany",
+    "lat": 48.3984,
+    "lon": 10.0,
+    "time_basis": "LMT",
+    "time_basis_context": "Kingdom of Wurttemberg, 1879: pre-standardization civil time = longitude-derived LMT (+0:40 from UTC); German standard time (Berlin Mean Time) only from 1893",
+    "expected_utc": "1879-03-14T10:50",
+    "rodden_rating": "AA",
+    "birth_data_sources": [
+      "Municipal Birth Registry of Ulm No. 224/1879 (via Rodden Astrological Data Collection, rating AA)",
+      "Aureas (published birth moment 10:50 UT; independent cross-check of the LMT arithmetic)"
+    ],
+    "reference": {
+      "hd_type": "Generator",
+      "definition": "Split",
+      "authority": "Emotional",
+      "profile": "1/4",
+      "defined_centers": [
+        "G",
+        "Heart/Ego",
+        "Root",
+        "Sacral",
+        "Solar Plexus"
+      ],
+      "defined_channels": [
+        [
+          6,
+          59
+        ],
+        [
+          25,
+          51
+        ],
+        [
+          30,
+          41
+        ]
+      ],
+      "personality_gates": [
+        5,
+        6,
+        8,
+        17,
+        24,
+        25,
+        30,
+        31,
+        36,
+        39,
+        41,
+        51,
+        59,
+        60,
+        63
+      ],
+      "design_gates": [
+        8,
+        10,
+        11,
+        12,
+        14,
+        27,
+        31,
+        36,
+        38,
+        41,
+        46,
+        54,
+        59
+      ],
+      "personality_sun": {
+        "gate": 36,
+        "line": 1
+      },
+      "design_sun": {
+        "gate": 11,
+        "line": 4
+      },
+      "incarnation_cross": "Right Angle Cross of Eden (36/6 | 11/12)",
+      "design_utc": "1878-12-17T12:51:00Z",
+      "both_gates": [
+        8,
+        31,
+        36,
+        41,
+        59
+      ]
+    },
+    "reference_source": "Golden values per task brief (Generator/Emotional/1/4/Split, Cross of Eden 36/6|11/12); engine-computed fields filled from hd-bodygraph engine run at 1879-03-14T10:50Z (mcp_client compute_natal_chart, 2026-11-21, error None, meta utc-passthrough 1879-03-14T10:50:00Z; public API 11:30 Europe/Berlin -> 10:50 UTC lmt-longitude agrees on type/profile/authority/definition/centers). design_utc CORRECTED 2026-11-21 (t_855b5c86, Jimmy verdict #6145 F2) from 1879-03-06T06:31Z to the 88-degree-arc moment 1878-12-17T12:51:00Z: at the old moment the design Sun sits at 345.35 deg = gate 63/5, inconsistent with the published Cross of Eden; at the arc moment the design Sun is 265.507748 deg = gate 11/4, matching the published cross 36/6|11/12",
+    "status": "locked",
+    "appendix_reason": null
+  },
+  {
+    "name": "Sigmund Freud",
+    "birth_local": "1856-05-06T18:30",
+    "place": "Freiberg, Moravia (now P\u0159\u00edbor, Czech Republic)",
+    "lat": 49.6403,
+    "lon": 18.1436,
+    "time_basis": "LMT",
+    "time_basis_context": "Austrian Empire, 1856: pre-standardization civil time = longitude-derived LMT; the 15\u00b0E meridian standard was not adopted until 1891",
+    "expected_utc": "1856-05-06T17:17",
+    "rodden_rating": "AA",
+    "birth_data_sources": [
+      "Astro-Databank: 6 May 1856 18:30, rating AA, birth time source quoted BC/BR (horos.me mirror of the ADB entry; Basil Arcana source-note check 2026-11-10)",
+      "Astrotheme: Sigmund Freud portrait \u2014 'Birth certificate or birth record', Lois Rodden; published positions Sun 16\u00b020' Taurus, Moon 14\u00b040' Gemini, Mercury 27\u00b047' Taurus, Venus 26\u00b012' Aries, Mars 3\u00b022' Libra, Jupiter 29\u00b034' Pisces, Asc 10\u00b008' Scorpio"
+    ],
+    "reference": {
+      "hd_type": "Manifesting Generator",
+      "definition": "Split",
+      "authority": "Emotional",
+      "profile": "4/6",
+      "defined_centers": [
+        "G",
+        "Sacral",
+        "Solar Plexus",
+        "Spleen",
+        "Throat"
+      ],
+      "defined_channels": [
+        [
+          1,
+          8
+        ],
+        [
+          12,
+          22
+        ],
+        [
+          27,
+          50
+        ]
+      ],
+      "personality_gates": [
+        1,
+        2,
+        4,
+        8,
+        12,
+        22,
+        23,
+        25,
+        27,
+        28,
+        32,
+        35,
+        42,
+        46
+      ],
+      "design_gates": [
+        2,
+        3,
+        7,
+        12,
+        13,
+        18,
+        27,
+        37,
+        39,
+        50,
+        55,
+        57,
+        58,
+        63
+      ],
+      "personality_sun": {
+        "gate": 2,
+        "line": 4
+      },
+      "design_sun": {
+        "gate": 13,
+        "line": 6
+      },
+      "both_gates": [
+        2,
+        12,
+        27
+      ],
+      "incarnation_cross": "Right Angle Cross of the Sphinx 3 (2/1 | 13/7)",
+      "design_utc": "1856-02-07T20:24"
+    },
+    "reference_source": "hd-bodygraph engine run at 1856-05-06T17:17Z (mcp_client compute_natal_chart, 2026-11-21, error None, utc-passthrough); cross-checked vs Astrotheme published positions (Sun/Mercury/Venus/Mars/Jupiter to the arcminute; Moon 0.15\u00b0; Asc within 2.7\u00b0 \u2014 see notes for the 14\u00b026\u2032 LMT variant)",
+    "status": "locked",
+    "appendix_reason": null
+  },
+  {
+    "name": "Queen Victoria",
+    "birth_local": "1819-05-24T04:15",
+    "place": "Kensington Palace, London, United Kingdom",
+    "lat": 51.505,
+    "lon": -0.1883,
+    "time_basis": "LMT",
+    "time_basis_context": "United Kingdom, 1819: pre-standardization civil time = longitude-derived LMT (Greenwich Mean Time adopted for railways only from 1847)",
+    "expected_utc": "1819-05-24T04:16",
+    "rodden_rating": null,
+    "birth_data_sources": [
+      "Zadkiel's Almanac, June 1897 (IAPSOP scan): quotes the official bulletin \u2014 'quarter past four o'clock in the morning of the 24th of May, 1819, at Kensington Palace'; 'The time of birth is on record'",
+      "Astrotheme: Queen Victoria portrait \u2014 born May 24, 1819, 04:15 AM, London [0.10W; 51.30N]; Sun 2\u00b007' Gemini, Moon 3\u00b041' Gemini; data traces to Lois Rodden's collections (Profiles of Women: Astro-Data I)"
+    ],
+    "reference": {
+      "hd_type": null,
+      "definition": null,
+      "authority": null,
+      "profile": null,
+      "defined_centers": null,
+      "defined_channels": null,
+      "personality_gates": null,
+      "design_gates": null,
+      "personality_sun": null,
+      "design_sun": null,
+      "incarnation_cross": null,
+      "design_utc": null
+    },
+    "reference_source": null,
+    "status": "appendix",
+    "appendix_reason": "Rule (1) failed: Rodden rating AA or A not established \u2014 no rating letter found in any reachable source. The Astro-Databank page at astro.com/astro-databank/Queen_Victoria loads (live-browser read 2026-11-21) but carries no entry text ('There is currently no text in this page'); the time traces to Lois Rodden's collections and the 1819 official bulletin, but no AA/A rating letter is published anywhere reachable. Time (04:15, official bulletin) and place (Kensington Palace \u2014 corrected from the brief's Windsor Castle, which is wrong) ARE established; the row fails only on the rating evidence. No engine run filed for an appendix row; the computed moment 04:15:45 UTC is on file in the notes if a rating ever surfaces."
+  },
+  {
+    "name": "Vincent van Gogh",
+    "birth_local": "1853-03-30T11:00",
+    "place": "Zundert, Netherlands",
+    "lat": 51.4733,
+    "lon": 4.6553,
+    "time_basis": "LMT",
+    "time_basis_context": "Netherlands, 1853: pre-standardization civil time = longitude-derived LMT (Amsterdam Mean Time only from 1909)",
+    "expected_utc": "1853-03-30T10:41",
+    "rodden_rating": "AA",
+    "birth_data_sources": [
+      "Astro-Databank: 30 Mar 1853 11:00, rating AA, birth certificate supplied by Steinbrecher + matching Gauquelin vol. 4 record 1444 (Basil Arcana source-note check 2026-11-10; horos.me: 'BC/BR in hand')",
+      "Astrotheme: Vincent van Gogh \u2014 born March 30, 1853, 11:00 AM, Zundert; Sun 9\u00b039' Aries, Moon 20\u00b044' Sagittarius, AS 21\u00b006' Cancer, MC 22\u00b000' Pisces"
+    ],
+    "reference": {
+      "hd_type": "Manifesting Generator",
+      "definition": "Split",
+      "authority": "Sacral",
+      "profile": "1/3",
+      "defined_centers": [
+        "G",
+        "Heart/Ego",
+        "Sacral",
+        "Throat"
+      ],
+      "defined_channels": [
+        [
+          5,
+          15
+        ],
+        [
+          21,
+          45
+        ]
+      ],
+      "personality_gates": [
+        2,
+        3,
+        11,
+        21,
+        22,
+        26,
+        27,
+        36,
+        42,
+        45,
+        48,
+        62,
+        63
+      ],
+      "design_gates": [
+        3,
+        5,
+        9,
+        10,
+        15,
+        24,
+        26,
+        27,
+        33,
+        37,
+        38,
+        39,
+        46,
+        50,
+        54
+      ],
+      "personality_sun": {
+        "gate": 21,
+        "line": 1
+      },
+      "design_sun": {
+        "gate": 38,
+        "line": 3
+      },
+      "both_gates": [
+        3,
+        26,
+        27
+      ],
+      "incarnation_cross": "Cross of (21/48 | 38/39)",
+      "design_utc": "1853-01-02T01:39"
+    },
+    "reference_source": "hd-bodygraph engine run at 1853-03-30T10:41Z (mcp_client compute_natal_chart, 2026-11-21, error None, utc-passthrough); cross-checked vs Astrotheme published positions (Sun/Moon/Asc/MC exact to the arcminute)",
+    "status": "locked",
+    "appendix_reason": null
+  },
+  {
+    "name": "Marie Curie",
+    "birth_local": "1867-11-07T12:00",
+    "place": "Warsaw, Poland (then Russian-occupied Congress Poland)",
+    "lat": 52.25,
+    "lon": 21.0,
+    "time_basis": "LMT",
+    "time_basis_context": "Congress Poland, 1867: Warsaw ran on its own local mean time until Central European Time arrived 5 Aug 1915",
+    "expected_utc": "1867-11-07T10:36",
+    "rodden_rating": "AA",
+    "birth_data_sources": [
+      "Astro-Databank: 7 Nov 1867 12:00 noon, rating AA, quoted baptism certificate (Basil Arcana source-note check 2026-11-10; parish civil-status act No. 29 of 1868 \u2014 father's declaration 23 Jan 1868, birth 7 Nov 1867 at twelve noon, same-day baptism \u2014 per TropicalAstro's archive-scan account)",
+      "Astrotheme: Marie Curie \u2014 born November 7, 1867, 12:00 PM, Warsaw (birth time source: Dariuxz Proskurnicki, birth certificate); Sun 14\u00b035' Scorpio, Moon 16\u00b029' Pisces, AS 12\u00b002' Capricorn, MC 18\u00b037' Scorpio"
+    ],
+    "reference": {
+      "hd_type": "Manifesting Generator",
+      "definition": "Split",
+      "authority": "Emotional",
+      "profile": "2/4",
+      "defined_centers": [
+        "G",
+        "Root",
+        "Sacral",
+        "Solar Plexus",
+        "Throat"
+      ],
+      "defined_channels": [
+        [
+          2,
+          14
+        ],
+        [
+          7,
+          31
+        ],
+        [
+          39,
+          55
+        ]
+      ],
+      "personality_gates": [
+        1,
+        2,
+        9,
+        14,
+        21,
+        30,
+        38,
+        39,
+        63,
+        64
+      ],
+      "design_gates": [
+        1,
+        2,
+        5,
+        7,
+        13,
+        21,
+        31,
+        39,
+        43,
+        46,
+        54,
+        55,
+        63,
+        64
+      ],
+      "personality_sun": {
+        "gate": 1,
+        "line": 2
+      },
+      "design_sun": {
+        "gate": 7,
+        "line": 4
+      },
+      "both_gates": [
+        1,
+        2,
+        21,
+        39,
+        63,
+        64
+      ],
+      "incarnation_cross": "Right Angle Cross of the Sphinx (1/2 | 7/13)",
+      "design_utc": "1867-08-09T16:51"
+    },
+    "reference_source": "hd-bodygraph engine run at 1867-11-07T10:36Z (mcp_client compute_natal_chart, 2026-11-21, error None, utc-passthrough); cross-checked vs Astrotheme published positions (Sun/Moon/Asc/MC exact to the arcminute)",
+    "status": "locked",
+    "appendix_reason": null
+  },
+  {
+    "name": "Charles Darwin",
+    "birth_local": "1809-02-12",
+    "place": "Shrewsbury, United Kingdom",
+    "lat": 52.7167,
+    "lon": -2.7333,
+    "time_basis": "LMT",
+    "time_basis_context": "United Kingdom, 1809: pre-standardization civil time = longitude-derived LMT",
+    "expected_utc": null,
+    "rodden_rating": "DD",
+    "birth_data_sources": [
+      "Astro-Databank: 12 Feb 1809, rating DD, birth time source conflicting/unverified; source notes cite an astrology magazine + speculative alternatives incl. 06:00 and a later rectification (Basil Arcana source-note check 2026-11-10; horos.me: 'Rating: DD, Birth time source: Conflicting/unverified')",
+      "Astrotheme: Charles Darwin \u2014 born February 12, 1809, 3:00 AM, Shrewsbury; Sun 23\u00b004' Aquarius, Moon 21\u00b028' Capricorn (carries the 03:00 catalogue time; not record-based)"
+    ],
+    "reference": {
+      "hd_type": null,
+      "definition": null,
+      "authority": null,
+      "profile": null,
+      "defined_centers": null,
+      "defined_channels": null,
+      "personality_gates": null,
+      "design_gates": null,
+      "personality_sun": null,
+      "design_sun": null,
+      "incarnation_cross": null,
+      "design_utc": null
+    },
+    "reference_source": null,
+    "status": "appendix",
+    "appendix_reason": "Rules (1)+(2) failed: Rodden rating DD (conflicting/unverified), not AA/A; no record-based birth time \u2014 published times conflict (03:00 catalogue time, 06:00 alternative, a later rectification) and no birth-time document exists. The 03:00 time is not used."
+  }
+]
