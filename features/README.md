@@ -56,3 +56,5 @@ Keep implementation details out of the map. Name only user paths, stable handles
 - [Run the refine loop](./refine-loop.md) — `npm run refine`, the autonomous pixel+vision refinement loop and its stop conditions.
 - [Apply coordinate fixes](./apply-fixes.md) — `npm run apply-fixes`, patching `src/geometry.ts` from a diff file.
 - [Diff extracted structures](./diff-structures.md) — `npm run diff-structures`, comparing reference vs rendered geometry JSON.
+- [Render with the Python canonical renderer](./render-bodygraph-python.md) — `renderer/render_bodygraph.py`, the pure-function Python renderer: demo vector, CEN-07 palette, 36/36 channel set.
+- [Bridge: MCP engine chart to bodygraph SVG](./bridge.md) — `bridge.py`, computes a natal chart via the OpenHumanDesignMCP engine and drives the Node renderer.
